@@ -1,0 +1,6 @@
+{
+  "name": "Ward Four",
+  "description": "A hyper-realistic first-person survival horror experience set inside a flooded, abandoned psychiatric sub-basement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
